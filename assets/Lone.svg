@@ -42,9 +42,7 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",mo
 <text x="560" y="412.8" clip-path="url(#t2)"><tspan fill="#7cc8ff">lonesundem</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#b9e3ff">github</tspan><tspan fill="#8b949e">:~$ </tspan><tspan fill="#e6edf3">cat jobber-nå-med.txt</tspan></text>
 <text class="o4" x="560" y="440.8" fill="#c9d1d9"><tspan fill="#d6f0ff">▸</tspan> Botkasse   <tspan fill="#8fd0ff">▸</tspan> Profil   <tspan fill="#4fb3ff">▸</tspan> Doomlearn</text>
 <text x="560" y="484.8" clip-path="url(#t3)"><tspan fill="#7cc8ff">lonesundem</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#b9e3ff">github</tspan><tspan fill="#8b949e">:~$ </tspan><tspan fill="#e6edf3">cat lærer-nå.txt</tspan></text>
-<text class="o5" x="560" y="512.8" fill="#c9d1d9"><tspan fill="#d6f0ff">▸</tspan> Infrastruktur: grunnleggende ferdigheter   
-  <tspan fill="#8fd0ff">▸</tspan> Informasjonsteknologi  
-  <tspan fill="#4fb3ff">▸</tspan> Matte 2C</text>
+<text class="o5" x="560" y="512.8" fill="#c9d1d9"><tspan fill="#d6f0ff">▸</tspan> Infrastruktur   <tspan fill="#8fd0ff">▸</tspan> Informasjonsteknologi  <tspan fill="#4fb3ff">▸</tspan> Matte 2C</text>
 <text class="o6" x="560" y="556.8" ><tspan fill="#7cc8ff">lonesundem</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#b9e3ff">github</tspan><tspan fill="#8b949e">:~$ </tspan><tspan class="cur" fill="#7cc8ff">█</tspan></text>
 </g>
 <rect x=".5" y=".5" width="999" height="666" rx="14" fill="none" stroke="#30363d"/>
