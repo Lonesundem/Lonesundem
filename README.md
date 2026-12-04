@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-v2.svg" width="100%" alt="LONESUNDEM – animert ASCII-portrett og om meg: student i digital infrastruktur og cybersikkerhet @ NTNU, markedsføringsledelse @ BI" />
+  <img src="./assets/Lone.svg" width="100%" alt="LONESUNDEM – animert ASCII-portrett og om meg: student i digital infrastruktur og cybersikkerhet @ NTNU, markedsføringsledelse @ BI" />
 </p>
 
 <h3 align="center">🛠️ Verktøy</h3>
